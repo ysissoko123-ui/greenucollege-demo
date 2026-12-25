@@ -278,3 +278,33 @@ footer .bottom .demo{color:var(--gold-soft)}
   .card:hover,.btn:hover{transform:none}
   .card:hover .card-img img{transform:none}
 }
+
+/* =====================================================================
+   THÈME « Green U College » — vert collège + crème + or doux,
+   titres SERIF (Georgia), formes très arrondies. Distinct du thème
+   bleu/sans-serif de WAS.
+   ===================================================================== */
+:root{
+  --navy:#14532d; --navy-2:#166534; --navy-3:#0b3b23;
+  --gold:#c8a24a; --gold-soft:#e0c079; --gold-ink:#8a6a12;
+  --paper:#f6f4ec; --card:#ffffff; --ink:#18240f; --muted:#5c6a52;
+  --line:#e6e0cf; --ok:#1f7a4d; --err:#b3261e;
+  --warn-bg:#fff7e6; --warn-bd:#e8c98a;
+  --serif:"Georgia","Times New Roman",serif;
+  --r-sm:14px; --r:18px; --r-lg:24px; --r-xl:32px;
+  --shadow:0 20px 46px rgba(11,59,35,.18);
+  --shadow-sm:0 8px 22px rgba(11,59,35,.10);
+}
+header.nav{background:rgba(246,244,236,.92)}
+.topbar{background:#0b3b23}
+.brand .mark{background:linear-gradient(135deg,#166534,#0b3b23);color:#e0c079}
+.btn,.btn.gold,.btn.ghost{border-radius:999px}
+.bb-view{border-radius:32px}
+.card{border-radius:24px}
+.card-img{border-radius:24px 24px 0 0}
+.bb-1{background:radial-gradient(120% 130% at 82% 12%,#2f8a4f 0%,#166534 42%,#0b3b23 100%)}
+.bb-2{background:radial-gradient(120% 130% at 80% 10%,#b9892b 0%,#5a4a18 40%,#0b3b23 100%)}
+.bb-3{background:radial-gradient(120% 130% at 20% 12%,#2f8a4f 0%,#166534 46%,#0b3b23 100%)}
+.bb-4{background:radial-gradient(120% 130% at 78% 14%,#0f7a6a 0%,#166534 46%,#0b3b23 100%)}
+footer{background:#0b3b23}
+.notice{background:#0f2e1d;color:#e0c079}
